@@ -1,0 +1,14 @@
+{
+  "timestamp": "20250829-165009",
+  "mode": "passive",
+  "score": 80,
+  "label": "live",
+  "parts": {
+    "blink": 1.0,
+    "mouth": 1.0,
+    "motion": 0.0,
+    "texture": 1.0
+  },
+  "active_status": null,
+  "active_steps": null
+}
